@@ -48,10 +48,12 @@ Se implementó una **regresión lineal múltiple** (train/test split) con variab
 - **MAE** (Mean Absolute Error): error medio en $, interpretable para negocio.  
 - **R²**: fracción de variabilidad explicada por el modelo.
 
-**Interpretación de coeficientes (ejemplo)**
-- `smoker = 1` → incremento esperado en `charges` de X \$ (manteniendo el resto fijo).  
-- Cada año adicional de `age` → +Y \$ en `charges`.  
-- Cada punto extra de `bmi` → +Z \$ en `charges`.
+**Interpretación de coeficientes (modelo obtenido)**
+
+- `smoker = 1` → incremento esperado en `charges` de ≈ **23,653 $** (manteniendo el resto fijo).  
+- Cada año adicional de `age` → +**257 $** en `charges`.  
+- Cada punto extra de `bmi` → +**328 $** en `charges`.  
+- Cada hijo/a (`children`) → +**427 $** en `charges`.  
 
 > *Nota:* el objetivo es **ilustrar** impacto relativo (modelo base), no construir un tarifario real.
 
